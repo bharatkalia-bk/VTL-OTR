@@ -1,0 +1,18 @@
+{
+  "reportTitle": "Load and Performance Test Report",
+  "clause": "B4 Scalability: at least 20,000 concurrent candidate sessions/users",
+  "organisation": "Vensysco Technologies Limited",
+  "system": "MSSC Online Registration Portal",
+  "systemUrl": "https://d2g0c2pgtb004j.cloudfront.net/",
+  "environment": "Staging copy of production (same instance sizes and limits)",
+  "infrastructure": [
+    ["Frontend", "Amazon CloudFront + S3"],
+    ["API", "Amazon API Gateway (ap-south-1) + backend (fill in: Lambda/ECS/EC2, sizes, counts)"],
+    ["Authentication", "Amazon Cognito user pool"],
+    ["Database", "Fill in: engine, instance class, read replicas"]
+  ],
+  "loadGenerators": "Fill in: number of machines, size, region (for example 10 x c6i.4xlarge in ap-south-1)",
+  "testedBy": "Fill in: name, designation",
+  "witnessedBy": "Fill in if an independent agency or client witnessed the run, otherwise leave empty",
+  "notes": ""
+}

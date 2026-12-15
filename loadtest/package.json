@@ -1,0 +1,13 @@
+{
+  "name": "mssc-loadtest",
+  "private": true,
+  "type": "module",
+  "description": "Load and performance test kit for the MSSC registration portal (tender clause B4/B5).",
+  "scripts": {
+    "tokens": "node get-tokens.mjs",
+    "report": "node make-report.mjs"
+  },
+  "dependencies": {
+    "amazon-cognito-identity-js": "^6.3.12"
+  }
+}

@@ -1,0 +1,6 @@
+# Test accounts, tokens and raw results stay on the tester's machine
+accounts.csv
+tokens.json
+admin-token.txt
+results/
+node_modules/
