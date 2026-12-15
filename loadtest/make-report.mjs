@@ -586,7 +586,7 @@ svg{width:100%;height:auto}svg text{font-size:10px;fill:var(--mute)}.grid{stroke
     <h1>${esc(title)}</h1>
     <p>${esc(info.system || 'System under test')}</p>
   </div>
-  <p class="headline"><b style="color:var(--a)">${passed ? 'All acceptance criteria met' : 'Acceptance criteria not all met'}</b> &middot; Peak ${fmt(peakVus)} concurrent sessions &middot; p95 ${ms(all.pct(95))} &middot; Errors ${pc(errorRate, 2)}</p>
+  <p class="headline"><b style="color:var(--a)">${passed ? 'All acceptance criteria met' : 'Acceptance criteria not all met'}</b> &middot; Target ${fmt(target)} concurrent sessions &middot; Reached ${fmt(peakVus)} &middot; p95 ${ms(all.pct(95))} &middot; Errors ${pc(errorRate, 2)}</p>
   <div class="meta"><table class="kv">${docRows}</table></div>
   <div class="foot"><span>${esc(brand.name)}${brand.address ? `<br>${esc(brand.address)}` : ''}</span><span style="text-align:right">${esc(brand.website || '')}</span></div>
 </section>
