@@ -75,13 +75,17 @@ k6 run -e PROFILE=peak \
   --out csv=results/gen01.csv.gz candidate-load.js
 ```
 
-Copy every machine's CSV file to one place, fill in a copy of `report-info.example.json`, then build the report:
+Copy every machine's CSV file to one place, fill in a copy of `report-info.example.json`, then build the report as HTML and PDF:
 
 ```bash
-node make-report.mjs --info report-info.json --target 20000 --out results/report.html results/gen*.csv.gz
+node make-report.mjs --info report-info.json --target 20000 --out results/report.html --pdf results/report.pdf results/gen*.csv.gz
 ```
 
-Open `results/report.html` in a browser and print it to PDF for the bid. Keep the raw CSV files: the hashes in the report point to them.
+The PDF needs Playwright (`npm install playwright`, then `npx playwright install chromium`). Without it, open the HTML in a browser and print to PDF. Keep the raw CSV files: the hashes in the report point to them.
+
+The report is branded for Cyberica Net Technologies (logo in `brand/`). To change the branding, add a `brand` block to the info file: `name`, `logo` (path), `primary`, `secondary`, `accent`, `accentDark`, `website`, `address`.
+
+The info file also takes `documentNo`, `version`, `status`, `classification`, `preparedFor`, `tenderRef`, `preparedBy`, `reviewedBy`, `approvedBy`, `summary`, `objectives`, `observations`, `limitations`, `recommendations` and `conclusion`. Everything measurable (load, response times, errors, phases, observations from the data) is computed from the CSV files.
 
 ## For the bid
 
